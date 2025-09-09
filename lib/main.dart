@@ -12,6 +12,7 @@
     @override
     Widget build(BuildContext context) {
       return MaterialApp(
+        debugShowCheckedModeBanner: false,
         title: "katalog hewan peliharaan",
         home: HomePage(pets: Pet.petList)
       );
